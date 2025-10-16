@@ -1,0 +1,15 @@
+/* Responsividade */
+@media (max-width: 768px) {
+    .timeline-item {
+        flex-direction: column !important;
+        text-align: center;
+    }
+
+    .timeline-item img {
+        width: 80%;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+}
